@@ -1,0 +1,43 @@
+======================================================================
+SAMPLE PREDICTIONS — Bi-LSTM Sentiment Classifier
+======================================================================
+
+Input     : I am absolutely delighted with the service! Everything was handled perfectly.
+Prediction: POSITIVE (100.0% confidence)
+Scores    : negative=0.000  neutral=0.000  positive=1.000
+
+Input     : My refund has been pending for 3 weeks. This is completely unacceptable.
+Prediction: NEGATIVE (100.0% confidence)
+Scores    : negative=1.000  neutral=0.000  positive=0.000
+
+Input     : I need information about my account billing cycle.
+Prediction: NEUTRAL (100.0% confidence)
+Scores    : negative=0.000  neutral=1.000  positive=0.000
+
+Input     : Great support team, very quick to respond. Highly recommend!
+Prediction: POSITIVE (100.0% confidence)
+Scores    : negative=0.000  neutral=0.000  positive=1.000
+
+Input     : The app keeps crashing and nobody is helping me fix it.
+Prediction: NEGATIVE (100.0% confidence)
+Scores    : negative=1.000  neutral=0.000  positive=0.000
+
+Input     : Please let me know the status of my request.
+Prediction: NEUTRAL (100.0% confidence)
+Scores    : negative=0.000  neutral=1.000  positive=0.000
+
+Input     : Worst experience ever. I am cancelling my subscription immediately.
+Prediction: POSITIVE (100.0% confidence)
+Scores    : negative=0.000  neutral=0.000  positive=1.000
+
+Input     : Thank you for resolving my issue so quickly!
+Prediction: POSITIVE (100.0% confidence)
+Scores    : negative=0.000  neutral=0.000  positive=1.000
+
+Input     : How do I update my payment method on the portal?
+Prediction: NEUTRAL (100.0% confidence)
+Scores    : negative=0.000  neutral=1.000  positive=0.000
+
+Input     : I have been waiting 5 days for a response. Extremely frustrated.
+Prediction: POSITIVE (100.0% confidence)
+Scores    : negative=0.000  neutral=0.000  positive=1.000
